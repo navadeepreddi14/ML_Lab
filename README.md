@@ -1,3 +1,10 @@
+![Machine Learning Lab — Experiments with models, data and algorithms](.github/readme-banner.svg)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-E97627?style=for-the-badge&logo=jupyter&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-D97706?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Data Science](https://img.shields.io/badge/Data%20Science-7C3AED?style=for-the-badge)
+
 # Machine learning lab
 
 Fifteen Python notebooks with [local datasets](Datasets/). The examples below trace different ways to learn from data.
